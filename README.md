@@ -6,7 +6,7 @@ curl -L -o setup-simple.sh "https://github.com/SifatAlMukit/miunlock-setup/raw/r
 ```
 
 ```bash
-curl -L -o setup-simple.sh "https://github.com/SifatAlMukit/miunlock-setup/raw/refs/heads/main/setup.sh"
+curl -L -o setup.sh "https://github.com/SifatAlMukit/miunlock-setup/raw/refs/heads/main/setup.sh"
 ```
 
 
